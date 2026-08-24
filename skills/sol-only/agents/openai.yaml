@@ -1,0 +1,8 @@
+interface:
+  display_name: "Sol Only"
+  short_description: "Keep all work in the primary GPT-5.6 Sol thread"
+  default_prompt: "Use $sol-only to keep this project's planning, implementation, testing, and review in GPT-5.6 Sol."
+
+policy:
+  allow_implicit_invocation: false
+

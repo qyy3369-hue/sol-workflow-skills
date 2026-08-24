@@ -1,0 +1,8 @@
+interface:
+  display_name: "Sol Luna Workflow"
+  short_description: "Plan in Sol, implement in Luna, review in Sol"
+  default_prompt: "Use $sol-luna-workflow to plan substantial work in Sol, implement it with one Luna worker, and review it in Sol."
+
+policy:
+  allow_implicit_invocation: false
+
